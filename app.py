@@ -14,7 +14,14 @@ tampilan.hero(
     "Cukup 1 menit dan <b>tanpa nama</b>.",
     "Prototipe Studi Independen UNESA × Celerates",
 )
-st.page_link("pages/1_Beri_Feedback.py", label="Beri Feedback", icon="📝")
+st.page_link("pages/1_Beri_Feedback.py", label="Mulai beri feedback", icon="📝")
+tampilan.langkah(
+    [
+        ("Pilih layanan", "Layanan yang baru Anda terima di kelurahan."),
+        ("Beri nilai 1-5", "Kecepatan, sikap petugas, prosedur, dan informasi."),
+        ("Kirim tanpa nama", "Tidak perlu identitas. Cukup 1 menit."),
+    ]
+)
 
 st.header("Informasi Pelayanan")
 j1, j2, j3 = st.columns(3)

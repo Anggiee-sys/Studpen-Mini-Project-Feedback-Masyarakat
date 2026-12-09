@@ -55,7 +55,7 @@ with st.form("form_feedback"):
     st.caption("Beri penilaian untuk tiap aspek: 1 = sangat buruk, 5 = sangat baik")
     ratings = {}
     for kolom, label in ASPEK.items():
-        ratings[kolom] = st.radio(label, [1, 2, 3, 4, 5], index=None, horizontal=True, key=kolom)
+        ratings[kolom] = st.segmented_control(label, [1, 2, 3, 4, 5], selection_mode="single", default=None, key=kolom)
     kritik = st.text_area(
         "Kritik dan saran (opsional)",
         max_chars=MAKS_KRITIK,
