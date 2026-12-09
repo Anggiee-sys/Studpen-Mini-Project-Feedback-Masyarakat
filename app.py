@@ -2,23 +2,25 @@ import streamlit as st
 
 import analisis as a
 import sheets
+import tampilan
 from config import LAYANAN, NAMA_APP
 
 st.set_page_config(page_title=NAMA_APP, page_icon="🏛️", layout="centered")
 
-st.title(NAMA_APP)
-st.caption("Prototipe Studi Independen UNESA × Celerates")
-
-st.write(
+tampilan.pasang()
+tampilan.hero(
+    NAMA_APP,
     "Bantu kelurahan meningkatkan pelayanan: beri penilaian atas layanan yang Anda terima. "
-    "Cukup 1 menit dan **tanpa nama**."
+    "Cukup 1 menit dan <b>tanpa nama</b>.",
+    "Prototipe Studi Independen UNESA × Celerates",
 )
 st.page_link("pages/1_Beri_Feedback.py", label="Beri Feedback", icon="📝")
 
 st.header("Informasi Pelayanan")
-st.markdown(
-    "**Jam buka:** 08.00-16.00 | **Jam layanan:** 09.00-15.00 | **Lama layanan:** sekitar 15-20 menit"
-)
+j1, j2, j3 = st.columns(3)
+j1.metric("Jam buka", "08.00-16.00")
+j2.metric("Jam layanan", "09.00-15.00")
+j3.metric("Lama layanan", "15-20 menit")
 st.markdown(
     "| Layanan | Gambaran persyaratan |\n"
     "|---|---|\n"

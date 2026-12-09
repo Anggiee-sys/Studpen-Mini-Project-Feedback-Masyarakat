@@ -3,6 +3,8 @@ from datetime import datetime, timedelta, timezone
 
 import streamlit as st
 
+import tampilan
+
 import sheets
 from config import ASPEK, LAYANAN, MAKS_KRITIK, SUMBER_FORM, SUMBER_VALID
 from validasi import validasi_input
@@ -18,6 +20,7 @@ JEDA_DETIK = 20  # jeda minimal antar pengiriman dari satu sesi (pencegah kirim 
 
 st.set_page_config(page_title="Beri Feedback", page_icon="📝", layout="centered")
 
+tampilan.pasang()
 st.title("Beri Feedback")
 st.write("Ceritakan pengalaman Anda dilayani di Kelurahan Geluran. Cukup 1 menit dan **tanpa nama**.")
 

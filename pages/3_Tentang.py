@@ -1,9 +1,12 @@
 import streamlit as st
 
+import tampilan
+
 from config import ASPEK, NAMA_APP
 
 st.set_page_config(page_title="Tentang", page_icon="ℹ️", layout="centered")
 
+tampilan.pasang()
 st.title("Tentang Aplikasi")
 st.write(
     f"**{NAMA_APP}** adalah prototipe sistem informasi dan monitoring kualitas pelayanan publik "

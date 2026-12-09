@@ -8,6 +8,7 @@ import analisis as a
 import auth
 import insight as ins
 import sheets
+import tampilan
 import teks as t
 from config import ASPEK, LAYANAN, MAKS_CATATAN, STATUS_TL
 from validasi import cek_kualitas_data, deteksi_data_pribadi, ringkas_kualitas
@@ -18,6 +19,7 @@ ASPEK_LABEL = list(ASPEK.values())
 
 st.set_page_config(page_title="Dashboard", page_icon="📊", layout="wide")
 
+tampilan.pasang()
 peran = auth.wajib_login()
 
 st.title("Dashboard Kualitas Pelayanan")
